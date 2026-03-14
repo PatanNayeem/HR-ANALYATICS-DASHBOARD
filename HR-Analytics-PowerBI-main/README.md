@@ -7,6 +7,7 @@ Problem Statement
 
 Organizations generate large amounts of employee data, making it difficult for HR teams to analyze workforce trends effectively. The HR Analytics Dashboard helps visualize key metrics such as employee attrition, department performance, gender distribution, salary patterns, and hiring trends, enabling better data-driven HR decisions.
 
+
 Objectives
 
 Analyze employee attrition across departments
@@ -89,26 +90,17 @@ Dashboard Development in Power BI
 
 ![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/ER%20Diagram.jpg)
 
-
-
 ##### 2. HR Analytics Overview
 
 ![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/1.%20Overview.png)
 
-
 ##### 3.  Demographics of the Company
 
-
-
 ![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/2.%20Demographics.png)
-
-
 
 ##### 4. Perfomance Tracker
 
 ![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/3.%20Performance%20Tracker.png)
-
-
 
 ##### 5. Attrition
 
