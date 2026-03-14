@@ -1,47 +1,127 @@
-# HR-Analytics-PowerBI
-HR Data Analytics portfolio project that deals with HR KPIs like Performance tracking, attrition rate. Project involved cleaning, transforming data and visualizing it to create a dashboard. I have used the MS Excel and Power BI's Query Editor for data cleaning and preprocessing and dashboard as part of Data Analyst(Power BI) track of Datacamp.
 
+Project Overview
 
-##### Note: The original dataset had more than 80K records which needed to be cleaned first and processed for this portfolio project and only the cleaned dataset of 76K records is present in repository.
+The HR Analytics Dashboard project is designed to analyze employee data and provide meaningful insights into workforce trends. This dashboard helps HR teams understand employee attrition, department performance, gender distribution, salary patterns, and hiring trends through interactive visualizations.
 
+Problem Statement
 
+Organizations generate large amounts of employee data, but analyzing this data manually can be difficult. The goal of this project is to create an interactive dashboard that transforms raw HR data into useful insights that help HR managers make better decisions regarding employee retention, recruitment, and workforce planning.
 
-##### Query Editing Tool: "Mircosoft Excel and Microsoft Power BI:
-##### Visualization Tool: "Microsoft Power BI"
+Objectives
+
+Analyze employee attrition across departments
+
+Understand gender distribution in the organization
+
+Study salary patterns across different job roles
+
+Monitor hiring trends over time
+
+Provide clear visual insights for HR decision-making
+
+Tools and Technologies Used
+
+Power BI – Data visualization and dashboard creation
+
+Excel / CSV – Data storage and preprocessing
+
+Power Query – Data transformation
+
+DAX – Creating calculated measures and KPIs
+
+Dataset Description
+
+The dataset contains employee information such as:
+
+Employee ID
+
+Age
+
+Gender
+
+Department
+
+Job Role
+
+Education
+
+Salary
+
+Hire Date
+
+Years at Company
+
+Performance Rating
+
+Attrition Status
+
+Dashboard Features
+
+The dashboard provides several visual insights including:
+
+Employee Attrition Analysis
+
+Department-wise Employee Distribution
+
+Gender Diversity Visualization
+
+Salary Analysis
+
+Hiring and Workforce Trends
+
+Project Workflow
+
+Data Collection
+
+Data Cleaning and Preprocessing
+
+Data Analysis
+
+Data Visualization
+
+Dashboard Development in Power BI
+
 
 #### DATA VISUALISATION
 
 ##### 1. Entity Relationship Diagram
 
-![](https://github.com/Pandey-Adarsh/HR-Analytics-PowerBI/blob/main/Visualization%20(Screenshots)/ER%20Diagram.jpg)
+![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/ER%20Diagram.jpg)
 
 
 
 ##### 2. HR Analytics Overview
 
-![](https://github.com/Pandey-Adarsh/HR-Analytics-PowerBI/blob/main/Visualization%20(Screenshots)/1.%20Overview.png)
-
+![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/1.%20Overview.png)
 
 
 ##### 3.  Demographics of the Company
 
 
 
-![](https://github.com/Pandey-Adarsh/HR-Analytics-PowerBI/blob/main/Visualization%20(Screenshots)/2.%20Demographics.png)
+![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/2.%20Demographics.png)
 
 
 
 ##### 4. Perfomance Tracker
 
-![](https://github.com/Pandey-Adarsh/HR-Analytics-PowerBI/blob/main/Visualization%20(Screenshots)/3.%20Performance%20Tracker.png)
+![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/3.%20Performance%20Tracker.png)
 
 
 
 ##### 5. Attrition
 
-![](https://github.com/Pandey-Adarsh/HR-Analytics-PowerBI/blob/main/Visualization%20(Screenshots)/4.%20HR%20Analytics%20Project%20Attrition.png)
+![](https://github.com/PatanNayeem/HR-ANALYATICS-DASHBOARD/blob/main/Visualization%20(Screenshots)/4.%20HR%20Analytics%20Project%20Attrition.png)
 
 
-###### Note: The PowerBI online publishing link isn't available right now because of subscription issues. I'll add that online link soon, so anyone can open it and interact with it as the whole thing is very dynamic.
+Results
 
+The dashboard helps HR teams quickly identify workforce trends and problem areas such as high attrition departments or salary imbalances. These insights support better HR decision-making and improve workforce management.
 
+Future Improvements
+
+Implement predictive analytics to forecast employee attrition
+
+Integrate real-time HR databases
+
+Enhance dashboard interactivity with advanced analytics
