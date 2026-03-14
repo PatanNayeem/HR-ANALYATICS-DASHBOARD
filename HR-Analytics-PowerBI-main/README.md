@@ -21,13 +21,14 @@ Provide clear visual insights for HR decision-making
 
 Tools and Technologies Used
 
-Power BI – Data visualization and dashboard creation
+Power BI/Tableau: For creating interactive dashboards and visual reports.
 
-Excel / CSV – Data storage and preprocessing
+Python: For data analysis and preprocessing.
 
-Power Query – Data transformation
+Excel/csv: For storing and managing the dataset.
 
-DAX – Creating calculated measures and KPIs
+Data Visualization: Used for advanced data visualizations.
+
 
 Dataset Description
 
@@ -116,12 +117,8 @@ Dashboard Development in Power BI
 
 Results
 
-The dashboard helps HR teams quickly identify workforce trends and problem areas such as high attrition departments or salary imbalances. These insights support better HR decision-making and improve workforce management.
+“Developed an HR Analytics Dashboard using Power BI to analyze employee attrition, salary patterns, and workforce trends for data-driven decision making.”
 
-Future Improvements
+Future scope
 
-Implement predictive analytics to forecast employee attrition
-
-Integrate real-time HR databases
-
-Enhance dashboard interactivity with advanced analytics
+The HR Analytics Dashboard can be improved by adding more employee data sources and using advanced analytics or machine learning to predict attrition trends. It can also include real-time data updates and enhanced visualizations to support better HR decision-making in larger organizations.
