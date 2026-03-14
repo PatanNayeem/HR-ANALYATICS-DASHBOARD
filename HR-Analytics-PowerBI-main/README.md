@@ -5,7 +5,7 @@ The HR Analytics Dashboard project is designed to analyze employee data and prov
 
 Problem Statement
 
-Organizations generate large amounts of employee data, but analyzing this data manually can be difficult. The goal of this project is to create an interactive dashboard that transforms raw HR data into useful insights that help HR managers make better decisions regarding employee retention, recruitment, and workforce planning.
+Organizations generate large amounts of employee data, making it difficult for HR teams to analyze workforce trends effectively. The HR Analytics Dashboard helps visualize key metrics such as employee attrition, department performance, gender distribution, salary patterns, and hiring trends, enabling better data-driven HR decisions.
 
 Objectives
 
