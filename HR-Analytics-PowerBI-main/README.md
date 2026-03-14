@@ -33,43 +33,7 @@ Data Visualization: Used for advanced data visualizations.
 
 Dataset Description
 
-The dataset contains employee information such as:
-
-Employee ID
-
-Age
-
-Gender
-
-Department
-
-Job Role
-
-Education
-
-Salary
-
-Hire Date
-
-Years at Company
-
-Performance Rating
-
-Attrition Status
-
-Dashboard Features
-
-The dashboard provides several visual insights including:
-
-Employee Attrition Analysis
-
-Department-wise Employee Distribution
-
-Gender Diversity Visualization
-
-Salary Analysis
-
-Hiring and Workforce Trends
+The dataset contains employee details such as ID, age, gender, department, job role, education, salary, hire date, years at company, performance rating, and attrition status. The dashboard provides insights into employee attrition, department-wise distribution, gender diversity, salary analysis, and hiring trends to support HR decision-making.
 
 Project Workflow
 
