@@ -1,0 +1,69 @@
+Project Overview
+
+The HR Analytics Dashboard project is designed to analyze employee data and provide meaningful insights into workforce trends. This dashboard helps HR teams understand employee attrition, department performance, gender distribution, salary patterns, and hiring trends through interactive visualizations.
+
+Problem Statement
+
+Organizations generate large amounts of employee data, making it difficult for HR teams to analyze workforce trends effectively. The HR Analytics Dashboard helps visualize key metrics such as employee attrition, department performance, gender distribution, salary patterns, and hiring trends, enabling better data-driven HR decisions.
+
+Objectives
+
+Analyze employee attrition across departments
+
+Understand gender distribution in the organization
+
+Study salary patterns across different job roles
+
+Monitor hiring trends over time
+
+Provide clear visual insights for HR decision-making
+
+Tools and Technologies Used
+
+Power BI/Tableau: For creating interactive dashboards and visual reports.
+
+Python: For data analysis and preprocessing.
+
+Excel/csv: For storing and managing the dataset.
+
+Data Visualization: Used for advanced data visualizations.
+
+Dataset Description
+
+The dataset contains employee details such as ID, age, gender, department, job role, education, salary, hire date, years at company, performance rating, and attrition status. The dashboard provides insights into employee attrition, department-wise distribution, gender diversity, salary analysis, and hiring trends to support HR decision-making.
+
+Project Workflow
+
+Data Collection
+
+Data Cleaning and Preprocessing
+
+Data Analysis
+
+Data Visualization
+
+Dashboard Development in Power BI
+
+DATA VISUALISATION
+1. Entity Relationship Diagram
+
+
+2. HR Analytics Overview
+
+
+3. Demographics of the Company
+
+
+4. Perfomance Tracker
+
+
+5. Attrition
+
+
+Results
+
+“Developed an HR Analytics Dashboard using Power BI to analyze employee attrition, salary patterns, and workforce trends for data-driven decision making.”
+
+Future scope
+
+The HR Analytics Dashboard can be improved by adding more employee data sources and using advanced analytics or machine learning to predict attrition trends. It can also include real-time data updates and enhanced visualizations to support better HR decision-making in larger organizations.
